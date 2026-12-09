@@ -59,15 +59,16 @@ form{display:flex;gap:9px}input{flex:1;min-width:0;height:54px;border:1px solid 
   if (!form || !input || !button || !results) return;
 
   var requestId = 0;
-  var databasePromise = fetch('./data/a1-vocabulary.json', { cache: 'no-cache' })
-    .then(function (response) {
-      if (!response.ok) throw new Error('HTTP ' + response.status);
-      return response.json();
-    })
-    .then(function (database) {
-      if (!database || !Array.isArray(database.records)) throw new Error('Invalid vocabulary database');
-      return database;
-    });
+  var databasePromise = Promise.all([
+    fetch('./data/a1-vocabulary.json', { cache: 'no-cache' }).then(function (response) { if (!response.ok) throw new Error('HTTP ' + response.status); return response.json(); }),
+    fetch('./data/general-vocabulary.json', { cache: 'no-cache' }).then(function (response) { if (!response.ok) return { records: [] }; return response.json(); }).catch(function () { return { records: [] }; })
+  ]).then(function (loaded) {
+    var a1 = loaded[0];
+    var general = loaded[1];
+    if (!a1 || !Array.isArray(a1.records)) throw new Error('Invalid vocabulary database');
+    var generalRecords = general && Array.isArray(general.records) ? general.records : [];
+    return { records: a1.records.concat(generalRecords) };
+  });
 
   function escapeHTML(value) {
     return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) {
@@ -520,6 +521,7 @@ form{display:flex;gap:9px}input{flex:1;min-width:0;height:54px;border:1px solid 
     if (record.article) grammar.push('Article · ' + record.article);
     if (record.plural) grammar.push('Plural · ' + record.plural);
     if (record.ipa) grammar.push('IPA · ' + record.ipa);
+    if (record.level && record.level !== 'A1') grammar.push('General vocabulary');
     var audio = Array.isArray(record.audio_sources) ? record.audio_sources.find(function (item) {
       return item && item.recording_type === 'native_recording' && /^de(?:-|$)/i.test(String(item.language || 'de')) && safeAudioUrl(item.url);
     }) : null;
@@ -554,11 +556,11 @@ form{display:flex;gap:9px}input{flex:1;min-width:0;height:54px;border:1px solid 
   function renderRelated(related, query) {
     if (!related.length) {
       return '<div class="panel"><h2 class="word-title">' + escapeHTML(query) +
-        '</h2><p class="bn">এই বানানে কোনো হুবহু A1 শব্দ পাওয়া যায়নি। বানান, Umlaut (ä/ö/ü) ও শব্দের রূপ পরীক্ষা করে আবার চেষ্টা করো।</p>' +
+        '</h2><p class="bn">এই বানানে কোনো হুবহু শব্দ পাওয়া যায়নি। বানান, Umlaut (ä/ö/ü) ও শব্দের রূপ পরীক্ষা করে আবার চেষ্টা করো।</p>' +
         '<p class="muted">ক্রিয়ার ক্ষেত্রে Infinitiv (যেমন gehen) দিয়ে খুঁজে দেখো।</p></div>' + dictionarySourceLinks(query);
     }
     return '<div class="panel"><h2 class="word-title">' + escapeHTML(query) +
-      '</h2><p class="bn">এই বানানে হুবহু কোনো A1 এন্ট্রি নেই। নিচে সম্ভাব্য সম্পর্কিত ফলাফল দেওয়া হলো:</p>' +
+      '</h2><p class="bn">এই বানানে হুবহু কোনো এন্ট্রি নেই। নিচে সম্ভাব্য সম্পর্কিত ফলাফল দেওয়া হলো:</p>' +
       related.map(function (candidate) {
         var r = candidate.record;
         var label = (r.article ? r.article + ' ' : '') + r.headword;
@@ -688,7 +690,7 @@ function entriesFrom(data,word,edition){
 function collectTranslations(value,out=[],seen=new Set()){if(!value)return out;if(Array.isArray(value)){value.forEach(v=>collectTranslations(v,out,seen));return out}if(typeof value!=='object')return out;const code=String(value.lang_code||value.code||value.language_code||'').toLowerCase(),lang=String(value.lang||value.language||'').toLowerCase();if(['bn','ben'].includes(code)||['bengali','bangla'].includes(lang)){const text=String(value.word||value.translation||value.term||value.text||'').trim();if(text&&!seen.has(text)){seen.add(text);out.push(text)}}Object.entries(value).forEach(([k,v])=>{if(k!=='examples')collectTranslations(v,out,seen)});return out}
 function normalizeSenses(entry){let senses=Array.isArray(entry.senses)?entry.senses:[];return senses.map(s=>{const g=s.glosses||s.raw_glosses||s.definitions||[];const glosses=(Array.isArray(g)?g:[g]).filter(x=>typeof x==='string'&&x.trim());return{glosses,translations:collectTranslations(s.translations||s.translation||[]),examples:Array.isArray(s.examples)?s.examples:[],tags:Array.isArray(s.tags)?s.tags:[]}}).filter(s=>s.glosses.length||s.translations.length)}
 async function translateToBangla(text,sourceLang){if(!text)return '';const query=String(text).trim().slice(0,450),source=sourceLang||'de';if(!query)return '';try{const p=new URLSearchParams({q:query,langpair:source+'|bn'});const r=await fetch('https://api.mymemory.translated.net/get?'+p.toString(),{signal:AbortSignal.timeout(4500)});if(r.ok){const d=await r.json();if(Number(d.responseStatus)===200){const t=String(d.responseData&&d.responseData.translatedText||'').trim();if(t&&t.toLowerCase()!==query.toLowerCase()&&!/MYMEMORY WARNING|PLEASE SELECT/i.test(t))return t}}}catch(e){}try{const p=new URLSearchParams({client:'gtx',sl:source,tl:'bn',dt:'t',q:query});const r=await fetch('https://translate.googleapis.com/translate_a/single?'+p.toString(),{signal:AbortSignal.timeout(4500)});if(!r.ok)return '';const d=await r.json();const t=Array.isArray(d)&&Array.isArray(d[0])?d[0].map(x=>Array.isArray(x)?x[0]||'':'').join('').trim():'';return t&&t.toLowerCase()!==query.toLowerCase()?t:''}catch(e){return ''}}
-const vocabularyDatabasePromise=fetch('./data/a1-vocabulary.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+const vocabularyDatabasePromise=Promise.all([fetch('./data/a1-vocabulary.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),fetch('./data/general-vocabulary.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([a1,general])=>{const a1Records=a1&&Array.isArray(a1.records)?a1.records:[];const generalRecords=general&&Array.isArray(general.records)?general.records:[];return{records:a1Records.concat(generalRecords)};}).catch(()=>null);
 function renderLocalVocabularyRecord(record,word){
  const lemma=String(record.headword||word);
  const displayLemma=record.article?lemma.charAt(0).toLocaleUpperCase('de-DE')+lemma.slice(1):lemma;
@@ -701,7 +703,7 @@ function renderLocalVocabularyRecord(record,word){
  const nativeAudio=Array.isArray(record.audio_sources)?record.audio_sources.find(a=>a&&a.recording_type==='native_recording'&&a.language&&/^de(?:-|$)/i.test(a.language)&&a.url):null;
  const audio=nativeAudio?'<div class="group"><p class="definition">জার্মান মাতৃভাষীর রেকর্ডিং · Wiktionary</p><audio controls preload="none" style="width:100%;height:42px" src="'+esc(nativeAudio.url)+'">অডিও চালানো যায়নি।</audio></div>':'';
  const example=record.example_de?'<div class="group"><h3 style="font-size:16px;line-height:1.6;margin:0 0 6px">'+esc(record.example_de)+'</h3>'+(record.example_bn?'<p class="bn">'+esc(record.example_bn)+'</p>':'')+'</div>':'';
- return '<div class="panel"><h2 class="word-title">'+esc(title)+'</h2><div class="meaning-glass"><div class="meaning-item">'+esc(record.bengali_meaning)+'</div></div>'+(record.english_gloss?'<p class="definition">English: '+esc(record.english_gloss)+'</p>':'')+(grammar.length?'<div>'+grammar.map(x=>'<span class="tag">'+esc(x)+'</span>').join('')+'</div>':'')+articleNote+pronunciation+audio+example+'<p class="source">A1 Vocabulary Database · '+esc(record.source||'')+'</p></div>';
+ return '<div class="panel"><h2 class="word-title">'+esc(title)+'</h2><div class="meaning-glass"><div class="meaning-item">'+esc(record.bengali_meaning)+'</div></div>'+(record.english_gloss?'<p class="definition">English: '+esc(record.english_gloss)+'</p>':'')+(grammar.length?'<div>'+grammar.map(x=>'<span class="tag">'+esc(x)+'</span>').join('')+'</div>':'')+articleNote+pronunciation+audio+example+'<p class="source">'+(record.level&&record.level!=='A1'?'General Vocabulary':'A1 Vocabulary Database')+' · '+esc(record.source||'')+'</p></div>';
 }
 async function render(entries,word,lookupKey=word){
  const vocabularyDatabase=await vocabularyDatabasePromise;
