@@ -1,0 +1,394 @@
+[
+ {
+  "de": ";\n    SharedPreferences prefs;\n    // de",
+  "article": "article",
+  "plural": "plural",
+  "bn": "bn",
+  "chapter": "chapter\n    static final String[] WORDS={\n      "
+ },
+ {
+  "de": "Stuhl",
+  "article": "der",
+  "plural": "die Stühle",
+  "bn": "চেয়ার",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Haus",
+  "article": "das",
+  "plural": "die Häuser",
+  "bn": "বাড়ি",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Wasser",
+  "article": "das",
+  "plural": "-",
+  "bn": "পানি",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Buch",
+  "article": "das",
+  "plural": "die Bücher",
+  "bn": "বই",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Schule",
+  "article": "die",
+  "plural": "die Schulen",
+  "bn": "স্কুল",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Stadt",
+  "article": "die",
+  "plural": "die Städte",
+  "bn": "শহর",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Mann",
+  "article": "der",
+  "plural": "die Männer",
+  "bn": "মানুষ / পুরুষ",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Frau",
+  "article": "die",
+  "plural": "die Frauen",
+  "bn": "মহিলা",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Kind",
+  "article": "das",
+  "plural": "die Kinder",
+  "bn": "শিশু",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Tag",
+  "article": "der",
+  "plural": "die Tage",
+  "bn": "দিন",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Nacht",
+  "article": "die",
+  "plural": "die Nächte",
+  "bn": "রাত",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Morgen",
+  "article": "der",
+  "plural": "die Morgen",
+  "bn": "সকাল",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Abend",
+  "article": "der",
+  "plural": "die Abende",
+  "bn": "সন্ধ্যা",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Essen",
+  "article": "das",
+  "plural": "-",
+  "bn": "খাবার",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Brot",
+  "article": "das",
+  "plural": "die Brote",
+  "bn": "রুটি",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Kaffee",
+  "article": "der",
+  "plural": "-",
+  "bn": "কফি",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Tee",
+  "article": "der",
+  "plural": "die Tees",
+  "bn": "চা",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Auto",
+  "article": "das",
+  "plural": "die Autos",
+  "bn": "গাড়ি",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Straße",
+  "article": "die",
+  "plural": "die Straßen",
+  "bn": "রাস্তা",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Tür",
+  "article": "die",
+  "plural": "die Türen",
+  "bn": "দরজা",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Fenster",
+  "article": "das",
+  "plural": "die Fenster",
+  "bn": "জানালা",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Zimmer",
+  "article": "das",
+  "plural": "die Zimmer",
+  "bn": "ঘর",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Bett",
+  "article": "das",
+  "plural": "die Betten",
+  "bn": "বিছানা",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Handy",
+  "article": "das",
+  "plural": "die Handys",
+  "bn": "মোবাইল",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Computer",
+  "article": "der",
+  "plural": "die Computer",
+  "bn": "কম্পিউটার",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Arbeit",
+  "article": "die",
+  "plural": "die Arbeiten",
+  "bn": "কাজ",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Zeit",
+  "article": "die",
+  "plural": "die Zeiten",
+  "bn": "সময়",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Geld",
+  "article": "das",
+  "plural": "-",
+  "bn": "টাকা",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Name",
+  "article": "der",
+  "plural": "die Namen",
+  "bn": "নাম",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Land",
+  "article": "das",
+  "plural": "die Länder",
+  "bn": "দেশ",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Sprache",
+  "article": "die",
+  "plural": "die Sprachen",
+  "bn": "ভাষা",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Freund",
+  "article": "der",
+  "plural": "die Freunde",
+  "bn": "বন্ধু",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Familie",
+  "article": "die",
+  "plural": "die Familien",
+  "bn": "পরিবার",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Mutter",
+  "article": "die",
+  "plural": "die Mütter",
+  "bn": "মা",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Vater",
+  "article": "der",
+  "plural": "die Väter",
+  "bn": "বাবা",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Bruder",
+  "article": "der",
+  "plural": "die Brüder",
+  "bn": "ভাই",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Schwester",
+  "article": "die",
+  "plural": "die Schwestern",
+  "bn": "বোন",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "groß",
+  "article": "-",
+  "plural": "-",
+  "bn": "বড়",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "klein",
+  "article": "-",
+  "plural": "-",
+  "bn": "ছোট",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "gut",
+  "article": "-",
+  "plural": "-",
+  "bn": "ভালো",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "neu",
+  "article": "-",
+  "plural": "-",
+  "bn": "নতুন",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "alt",
+  "article": "-",
+  "plural": "-",
+  "bn": "পুরোনো",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "schön",
+  "article": "-",
+  "plural": "-",
+  "bn": "সুন্দর",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "heute",
+  "article": "-",
+  "plural": "-",
+  "bn": "আজ",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "morgen",
+  "article": "-",
+  "plural": "-",
+  "bn": "আগামীকাল",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "gestern",
+  "article": "-",
+  "plural": "-",
+  "bn": "গতকাল",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Autobahn",
+  "article": "die",
+  "plural": "die Autobahnen",
+  "bn": "মহাসড়ক",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Butterbrot",
+  "article": "das",
+  "plural": "die Butterbrote",
+  "bn": "মাখন-রুটি",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Flasche",
+  "article": "die",
+  "plural": "die Flaschen",
+  "bn": "বোতল",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Handtuch",
+  "article": "das",
+  "plural": "die Handtücher",
+  "bn": "তোয়ালে",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Kindergarten",
+  "article": "der",
+  "plural": "die Kindergärten",
+  "bn": "শিশুদের স্কুল",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Koffer",
+  "article": "der",
+  "plural": "die Koffer",
+  "bn": "স্যুটকেস",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Nudel",
+  "article": "die",
+  "plural": "die Nudeln",
+  "bn": "নুডলস",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Würstchen",
+  "article": "das",
+  "plural": "die Würstchen",
+  "bn": "ছোট সসেজ",
+  "chapter": "A1-K1"
+ },
+ {
+  "de": "Wort",
+  "article": "das",
+  "plural": "die Wörter",
+  "bn": "শব্দ",
+  "chapter": "A1-K1"
+ }
+]

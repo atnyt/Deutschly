@@ -17,28 +17,14 @@ public class MainActivity extends Activity {
     String tab="Home";
     SharedPreferences prefs;
     // de|article|plural|bn|chapter
-    static final String[] WORDS={
-      "Tisch|der|die Tische|টেবিল|A1-K1","Stuhl|der|die Stühle|চেয়ার|A1-K1","Haus|das|die Häuser|বাড়ি|A1-K1",
-      "Wasser|das|-|পানি|A1-K1","Buch|das|die Bücher|বই|A1-K1","Schule|die|die Schulen|স্কুল|A1-K1",
-      "Stadt|die|die Städte|শহর|A1-K1","Mann|der|die Männer|মানুষ / পুরুষ|A1-K1","Frau|die|die Frauen|মহিলা|A1-K1",
-      "Kind|das|die Kinder|শিশু|A1-K1","Tag|der|die Tage|দিন|A1-K1","Nacht|die|die Nächte|রাত|A1-K1",
-      "Morgen|der|die Morgen|সকাল|A1-K1","Abend|der|die Abende|সন্ধ্যা|A1-K1","Essen|das|-|খাবার|A1-K1",
-      "Brot|das|die Brote|রুটি|A1-K1","Kaffee|der|-|কফি|A1-K1","Tee|der|die Tees|চা|A1-K1",
-      "Auto|das|die Autos|গাড়ি|A1-K1","Straße|die|die Straßen|রাস্তা|A1-K1","Tür|die|die Türen|দরজা|A1-K1",
-      "Fenster|das|die Fenster|জানালা|A1-K1","Zimmer|das|die Zimmer|ঘর|A1-K1","Bett|das|die Betten|বিছানা|A1-K1",
-      "Handy|das|die Handys|মোবাইল|A1-K1","Computer|der|die Computer|কম্পিউটার|A1-K1","Arbeit|die|die Arbeiten|কাজ|A1-K1",
-      "Zeit|die|die Zeiten|সময়|A1-K1","Geld|das|-|টাকা|A1-K1","Name|der|die Namen|নাম|A1-K1",
-      "Land|das|die Länder|দেশ|A1-K1","Sprache|die|die Sprachen|ভাষা|A1-K1","Freund|der|die Freunde|বন্ধু|A1-K1",
-      "Familie|die|die Familien|পরিবার|A1-K1","Mutter|die|die Mütter|মা|A1-K1","Vater|der|die Väter|বাবা|A1-K1",
-      "Bruder|der|die Brüder|ভাই|A1-K1","Schwester|die|die Schwestern|বোন|A1-K1","groß|-|-|বড়|A1-K1",
-      "klein|-|-|ছোট|A1-K1","gut|-|-|ভালো|A1-K1","neu|-|-|নতুন|A1-K1","alt|-|-|পুরোনো|A1-K1",
-      "schön|-|-|সুন্দর|A1-K1","heute|-|-|আজ|A1-K1","morgen|-|-|আগামীকাল|A1-K1","gestern|-|-|গতকাল|A1-K1"
-      ,"Autobahn|die|die Autobahnen|মহাসড়ক|A1-K1","Butterbrot|das|die Butterbrote|মাখন-রুটি|A1-K1"
-      ,"Flasche|die|die Flaschen|বোতল|A1-K1","Handtuch|das|die Handtücher|তোয়ালে|A1-K1"
-      ,"Kindergarten|der|die Kindergärten|শিশুদের স্কুল|A1-K1","Koffer|der|die Koffer|স্যুটকেস|A1-K1"
-      ,"Nudel|die|die Nudeln|নুডলস|A1-K1","Würstchen|das|die Würstchen|ছোট সসেজ|A1-K1"
-      ,"Wort|das|die Wörter|শব্দ|A1-K1"
-    };
+    static String[] WORDS=new String[0];
+    void loadWords(){ try{ java.io.InputStream in=getAssets().open("words.json");
+        byte[] buf=new byte[in.available()]; in.read(buf); in.close();
+        org.json.JSONArray a=new org.json.JSONArray(new String(buf,"UTF-8"));
+        WORDS=new String[a.length()];
+        for(int i=0;i<a.length();i++){ org.json.JSONObject o=a.getJSONObject(i);
+            WORDS[i]=o.getString("de")+"|"+o.getString("article")+"|"+o.getString("plural")+"|"+o.getString("bn")+"|"+o.getString("chapter"); }
+        }catch(Exception e){ WORDS=new String[0]; } }
     static final String[][] SOURCES={
       {"Daily Primary","Goethe-Institut A1 class",""},
       {"Daily Primary","deutsch mit shakil (online class)",""},
@@ -55,7 +41,7 @@ public class MainActivity extends Activity {
     static final String[] HOMEWORK={"Chapter 1 vocabulary","Chapter 2 vocabulary","Chapter 2 vocabulary exam preparation","Goethe class homework","Online class homework"};
 
     protected void onCreate(Bundle b){ super.onCreate(b);
-        prefs=getSharedPreferences("deutschly",MODE_PRIVATE);
+        loadWords(); prefs=getSharedPreferences("deutschly",MODE_PRIVATE);
         root=new LinearLayout(this); root.setOrientation(LinearLayout.VERTICAL); root.setBackgroundColor(BG);
         TextView title=tv("Deutschly",26,TXT,true); title.setPadding(dp(18),dp(18),dp(18),dp(2)); root.addView(title);
         TextView sub=tv("German A1  •  offline",13,DIM,false); sub.setPadding(dp(18),0,dp(18),dp(10)); root.addView(sub);
