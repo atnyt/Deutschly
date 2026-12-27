@@ -33,6 +33,11 @@ public class MainActivity extends Activity {
       "Bruder|der|die Brüder|ভাই|A1-K1","Schwester|die|die Schwestern|বোন|A1-K1","groß|-|-|বড়|A1-K1",
       "klein|-|-|ছোট|A1-K1","gut|-|-|ভালো|A1-K1","neu|-|-|নতুন|A1-K1","alt|-|-|পুরোনো|A1-K1",
       "schön|-|-|সুন্দর|A1-K1","heute|-|-|আজ|A1-K1","morgen|-|-|আগামীকাল|A1-K1","gestern|-|-|গতকাল|A1-K1"
+      ,"Autobahn|die|die Autobahnen|মহাসড়ক|A1-K1","Butterbrot|das|die Butterbrote|মাখন-রুটি|A1-K1"
+      ,"Flasche|die|die Flaschen|বোতল|A1-K1","Handtuch|das|die Handtücher|তোয়ালে|A1-K1"
+      ,"Kindergarten|der|die Kindergärten|শিশুদের স্কুল|A1-K1","Koffer|der|die Koffer|স্যুটকেস|A1-K1"
+      ,"Nudel|die|die Nudeln|নুডলস|A1-K1","Würstchen|das|die Würstchen|ছোট সসেজ|A1-K1"
+      ,"Wort|das|die Wörter|শব্দ|A1-K1"
     };
     static final String[][] SOURCES={
       {"Daily Primary","Goethe-Institut A1 class",""},
