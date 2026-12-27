@@ -1102,5 +1102,293 @@
   "plural": "die Limonaden",
   "bn": "লেমোনেড",
   "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k5_139",
+  "de": "Bibliothek",
+  "article": "die",
+  "plural": "die Bibliotheken",
+  "bn": "লাইব্রেরি",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_140",
+  "de": "Mensa",
+  "article": "die",
+  "plural": "die Mensen",
+  "bn": "ক্যান্টিন",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_141",
+  "de": "Oma",
+  "article": "die",
+  "plural": "die Omas",
+  "bn": "দাদি / নানি",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_142",
+  "de": "Uni",
+  "article": "die",
+  "plural": "die Unis",
+  "bn": "বিশ্ববিদ্যালয়",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_143",
+  "de": "Zeitung",
+  "article": "die",
+  "plural": "die Zeitungen",
+  "bn": "সংবাদপত্র",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_144",
+  "de": "Büro",
+  "article": "das",
+  "plural": "die Büros",
+  "bn": "অফিস",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_145",
+  "de": "Uhrzeit",
+  "article": "die",
+  "plural": "die Uhrzeiten",
+  "bn": "সময়",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_146",
+  "de": "Viertel",
+  "article": "das",
+  "plural": "die Viertel",
+  "bn": "চতুর্থাংশ",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_147",
+  "de": "Geburtstag",
+  "article": "der",
+  "plural": "die Geburtstage",
+  "bn": "জন্মদিন",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_148",
+  "de": "Geige",
+  "article": "die",
+  "plural": "die Geigen",
+  "bn": "বেহালা",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_149",
+  "de": "Kalender",
+  "article": "der",
+  "plural": "die Kalender",
+  "bn": "ক্যালেন্ডার",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_150",
+  "de": "Onkel",
+  "article": "der",
+  "plural": "die Onkel",
+  "bn": "চাচা / মামা",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_151",
+  "de": "Spiel",
+  "article": "das",
+  "plural": "die Spiele",
+  "bn": "খেলা",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_152",
+  "de": "Training",
+  "article": "das",
+  "plural": "die Trainings",
+  "bn": "প্রশিক্ষণ",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_153",
+  "de": "Trompete",
+  "article": "die",
+  "plural": "die Trompeten",
+  "bn": "ট্রাম্পেট",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_154",
+  "de": "Musikschule",
+  "article": "die",
+  "plural": "die Musikschulen",
+  "bn": "সঙ্গীত স্কুল",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_155",
+  "de": "Sohn",
+  "article": "der",
+  "plural": "die Söhne",
+  "bn": "ছেলে",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_156",
+  "de": "Tochter",
+  "article": "die",
+  "plural": "die Töchter",
+  "bn": "মেয়ে",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_157",
+  "de": "Techniker",
+  "article": "der",
+  "plural": "die Techniker",
+  "bn": "টেকনিশিয়ান",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_158",
+  "de": "Großmutter",
+  "article": "die",
+  "plural": "die Großmütter",
+  "bn": "দাদি / নানি",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_159",
+  "de": "Großvater",
+  "article": "der",
+  "plural": "die Großväter",
+  "bn": "দাদা / নানা",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_160",
+  "de": "Opa",
+  "article": "der",
+  "plural": "die Opas",
+  "bn": "দাদা / নানা",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_161",
+  "de": "Baby",
+  "article": "das",
+  "plural": "die Babys",
+  "bn": "শিশু",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_162",
+  "de": "Junge",
+  "article": "der",
+  "plural": "die Jungen",
+  "bn": "ছেলে",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_163",
+  "de": "Mädchen",
+  "article": "das",
+  "plural": "die Mädchen",
+  "bn": "মেয়ে",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_164",
+  "de": "Regel",
+  "article": "die",
+  "plural": "die Regeln",
+  "bn": "নিয়ম",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_165",
+  "de": "Ball",
+  "article": "der",
+  "plural": "die Bälle",
+  "bn": "বল",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_166",
+  "de": "Hund",
+  "article": "der",
+  "plural": "die Hunde",
+  "bn": "কুকুর",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_167",
+  "de": "Motorrad",
+  "article": "das",
+  "plural": "die Motorräder",
+  "bn": "মোটরসাইকেল",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_168",
+  "de": "Maus",
+  "article": "die",
+  "plural": "die Mäuse",
+  "bn": "ইঁদুর",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_169",
+  "de": "Tour",
+  "article": "die",
+  "plural": "die Touren",
+  "bn": "ভ্রমণ",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_170",
+  "de": "Karte",
+  "article": "die",
+  "plural": "die Karten",
+  "bn": "কার্ড",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_171",
+  "de": "Gruß",
+  "article": "der",
+  "plural": "die Grüße",
+  "bn": "শুভেচ্ছা",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_172",
+  "de": "Hausaufgabe",
+  "article": "die",
+  "plural": "die Hausaufgaben",
+  "bn": "বাড়ির কাজ",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_173",
+  "de": "Problem",
+  "article": "das",
+  "plural": "die Probleme",
+  "bn": "সমস্যা",
+  "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k5_174",
+  "de": "Party",
+  "article": "die",
+  "plural": "die Partys",
+  "bn": "পার্টি",
+  "chapter": "A1-K5"
  }
 ]
