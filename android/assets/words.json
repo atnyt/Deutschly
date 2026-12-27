@@ -814,5 +814,293 @@
   "plural": "die Plakate",
   "bn": "পোস্টার",
   "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k4_103",
+  "de": "Apfelsaft",
+  "article": "der",
+  "plural": "die Apfelsäfte",
+  "bn": "আপেলের রস",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_104",
+  "de": "Banane",
+  "article": "die",
+  "plural": "die Bananen",
+  "bn": "কলা",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_105",
+  "de": "Brötchen",
+  "article": "das",
+  "plural": "die Brötchen",
+  "bn": "ছোট রুটি",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_106",
+  "de": "Ei",
+  "article": "das",
+  "plural": "die Eier",
+  "bn": "ডিম",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_107",
+  "de": "Frühstück",
+  "article": "das",
+  "plural": "die Frühstücke",
+  "bn": "সকালের নাস্তা",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_108",
+  "de": "Kartoffel",
+  "article": "die",
+  "plural": "die Kartoffeln",
+  "bn": "আলু",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_109",
+  "de": "Lebensmittel",
+  "article": "das",
+  "plural": "die Lebensmittel",
+  "bn": "খাদ্যদ্রব্য",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_110",
+  "de": "Marmelade",
+  "article": "die",
+  "plural": "die Marmeladen",
+  "bn": "জ্যাম",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_111",
+  "de": "Mittagessen",
+  "article": "das",
+  "plural": "die Mittagessen",
+  "bn": "দুপুরের খাবার",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_112",
+  "de": "Müsli",
+  "article": "das",
+  "plural": "die Müslis",
+  "bn": "মুসলি",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_113",
+  "de": "Öl",
+  "article": "das",
+  "plural": "die Öle",
+  "bn": "তেল",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_114",
+  "de": "Orangensaft",
+  "article": "der",
+  "plural": "die Orangensäfte",
+  "bn": "কমলার রস",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_115",
+  "de": "Bäckerei",
+  "article": "die",
+  "plural": "die Bäckereien",
+  "bn": "বেকারি",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_116",
+  "de": "Metzgerei",
+  "article": "die",
+  "plural": "die Metzgereien",
+  "bn": "মাংসের দোকান",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_117",
+  "de": "Supermarkt",
+  "article": "der",
+  "plural": "die Supermärkte",
+  "bn": "সুপারমার্কেট",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_118",
+  "de": "Abendessen",
+  "article": "das",
+  "plural": "die Abendessen",
+  "bn": "রাতের খাবার",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_119",
+  "de": "Gurke",
+  "article": "die",
+  "plural": "die Gurken",
+  "bn": "শসা",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_120",
+  "de": "Kuchen",
+  "article": "der",
+  "plural": "die Kuchen",
+  "bn": "কেক",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_121",
+  "de": "Salat",
+  "article": "der",
+  "plural": "die Salate",
+  "bn": "সালাদ",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_122",
+  "de": "Schokolade",
+  "article": "die",
+  "plural": "die Schokoladen",
+  "bn": "চকলেট",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_123",
+  "de": "Suppe",
+  "article": "die",
+  "plural": "die Suppen",
+  "bn": "স্যুপ",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_124",
+  "de": "Tomate",
+  "article": "die",
+  "plural": "die Tomaten",
+  "bn": "টমেটো",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_125",
+  "de": "Wurst",
+  "article": "die",
+  "plural": "die Würste",
+  "bn": "সসেজ",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_126",
+  "de": "Apfel",
+  "article": "der",
+  "plural": "die Äpfel",
+  "bn": "আপেল",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_127",
+  "de": "Geschäft",
+  "article": "das",
+  "plural": "die Geschäfte",
+  "bn": "দোকান",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_128",
+  "de": "Einladung",
+  "article": "die",
+  "plural": "die Einladungen",
+  "bn": "নিমন্ত্রণ",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_129",
+  "de": "Nachricht",
+  "article": "die",
+  "plural": "die Nachrichten",
+  "bn": "বার্তা",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_130",
+  "de": "Getränk",
+  "article": "das",
+  "plural": "die Getränke",
+  "bn": "পানীয়",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_131",
+  "de": "Einkauf",
+  "article": "der",
+  "plural": "die Einkäufe",
+  "bn": "কেনাকাটা",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_132",
+  "de": "Birne",
+  "article": "die",
+  "plural": "die Birnen",
+  "bn": "নাশপাতি",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_133",
+  "de": "Fisch",
+  "article": "der",
+  "plural": "die Fische",
+  "bn": "মাছ",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_134",
+  "de": "Hähnchen",
+  "article": "das",
+  "plural": "die Hähnchen",
+  "bn": "মুরগি",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_135",
+  "de": "Olive",
+  "article": "die",
+  "plural": "die Oliven",
+  "bn": "জলপাই",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_136",
+  "de": "Preis",
+  "article": "der",
+  "plural": "die Preise",
+  "bn": "দাম",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_137",
+  "de": "Tüte",
+  "article": "die",
+  "plural": "die Tüten",
+  "bn": "ব্যাগ",
+  "chapter": "A1-K4"
+ },
+ {
+  "id": "a1_k4_138",
+  "de": "Limonade",
+  "article": "die",
+  "plural": "die Limonaden",
+  "bn": "লেমোনেড",
+  "chapter": "A1-K4"
  }
 ]
