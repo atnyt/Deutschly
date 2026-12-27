@@ -58,14 +58,14 @@ public class MainActivity extends Activity {
         body.setPadding(dp(14),dp(4),dp(14),dp(14)); sv.addView(body);
         root.addView(sv,new LinearLayout.LayoutParams(-1,0,1));
         LinearLayout tabs=new LinearLayout(this); tabs.setBackgroundColor(CARD);
-        for(String t:new String[]{"Home","Search","Cards","Homework","Sources"}){ TextView v=tv(t,13,t.equals(tab)?TXT:DIM,t.equals(tab));
+        for(String t:new String[]{"Home","Search","Cards","Exam","Homework","Sources"}){ TextView v=tv(t,13,t.equals(tab)?TXT:DIM,t.equals(tab));
             v.setGravity(Gravity.CENTER); v.setPadding(0,dp(14),0,dp(14));
             final String tt=t; v.setOnClickListener(new View.OnClickListener(){public void onClick(View x){tab=tt; render(); refreshTabs(tabs);}});
             tabs.addView(v,new LinearLayout.LayoutParams(0,-2,1)); }
         root.addView(tabs); setContentView(root); render();
     }
-    void refreshTabs(LinearLayout tabs){ String[] n={"Home","Search","Cards","Homework","Sources"};
-        for(int i=0;i<5;i++){ TextView v=(TextView)tabs.getChildAt(i); v.setTextColor(n[i].equals(tab)?TXT:DIM); } }
+    void refreshTabs(LinearLayout tabs){ String[] n={"Home","Search","Cards","Exam","Homework","Sources"};
+        for(int i=0;i<6;i++){ TextView v=(TextView)tabs.getChildAt(i); v.setTextColor(n[i].equals(tab)?TXT:DIM); } }
     int dp(int v){ return (int)(v*getResources().getDisplayMetrics().density); }
     TextView tv(String s,int sp,int c,boolean bold){ TextView v=new TextView(this); v.setText(s); v.setTextSize(sp);
         v.setTextColor(c); if(bold)v.setTypeface(Typeface.DEFAULT_BOLD); return v; }
@@ -74,7 +74,7 @@ public class MainActivity extends Activity {
         LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-1,-2); p.bottomMargin=dp(10); l.setLayoutParams(p); return l; }
     void render(){ body.removeAllViews();
         if(tab.equals("Home")) home(); else if(tab.equals("Search")) search();
-        else if(tab.equals("Cards")) cards(); else if(tab.equals("Homework")) homework(); else sources(); }
+        else if(tab.equals("Cards")) cards(); else if(tab.equals("Exam")) exam(); else if(tab.equals("Homework")) homework(); else sources(); }
     void home(){
         LinearLayout c=card(); c.addView(tv("Goethe-Institut A1",17,TXT,true));
         c.addView(tv("Friday & Saturday",14,MUT,false)); c.addView(tv("17:45 – 22:00",20,TXT,true));
@@ -129,6 +129,37 @@ public class MainActivity extends Activity {
                 if(k==0)prefs.edit().putInt("bucket"+cardIdx,1).apply();
                 if(k==1)prefs.edit().putInt("bucket"+cardIdx,2).apply();
                 cardIdx=(cardIdx+1)%WORDS.length; cardShow=false; render(); }});
+            row.addView(btn,new LinearLayout.LayoutParams(0,-2,1)); }
+        body.addView(row);
+    }
+
+    int examIdx=0, examScore=0, examDone=0; String examMsg="";
+    java.util.List<String[]> examWords(){
+        java.util.List<String[]> l=new java.util.ArrayList<String[]>();
+        for(String w:WORDS){ String[] f=w.split("\\|"); if(!f[1].equals("-")) l.add(f); }
+        return l; }
+    void exam(){
+        java.util.List<String[]> l=examWords();
+        body.addView(tv("Article exam  der / die / das",17,TXT,true));
+        body.addView(tv("Score "+examScore+" / "+examDone+"   •   Question "+(examDone+1)+" / "+l.size(),13,DIM,false));
+        if(!examMsg.isEmpty()) body.addView(tv(examMsg,14,MUT,false));
+        if(examDone>=l.size()){ LinearLayout c=card();
+            c.addView(tv("Finished. Score "+examScore+" / "+l.size(),18,TXT,true));
+            Button b=new Button(this); b.setText("Start again"); b.setBackgroundColor(CARD); b.setTextColor(TXT);
+            b.setOnClickListener(new View.OnClickListener(){public void onClick(View v){
+                examIdx=0; examScore=0; examDone=0; examMsg=""; render(); }});
+            c.addView(b); body.addView(c); return; }
+        final String[] f=l.get(examIdx%l.size());
+        LinearLayout c=card(); TextView big=tv("___ "+f[0],28,TXT,true); big.setGravity(Gravity.CENTER);
+        c.addView(big); c.addView(tv(f[3],14,MUT,false)); body.addView(c);
+        LinearLayout row=new LinearLayout(this);
+        for(String a:new String[]{"der","die","das"}){ final String ans=a;
+            Button btn=new Button(this); btn.setText(a); btn.setBackgroundColor(CARD); btn.setTextColor(TXT);
+            btn.setOnClickListener(new View.OnClickListener(){public void onClick(View v){
+                examDone++;
+                if(ans.equals(f[1])){ examScore++; examMsg="Correct: "+f[1]+" "+f[0]; }
+                else examMsg="Wrong. Correct: "+f[1]+" "+f[0]+" ("+f[3]+")";
+                examIdx++; render(); }});
             row.addView(btn,new LinearLayout.LayoutParams(0,-2,1)); }
         body.addView(row);
     }
