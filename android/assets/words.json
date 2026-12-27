@@ -390,5 +390,75 @@
   "plural": "die Wörter",
   "bn": "শব্দ",
   "chapter": "A1-K1"
+ },
+ {
+  "de": "Freundin",
+  "article": "die",
+  "plural": "die Freundinnen",
+  "bn": "বান্ধবী",
+  "chapter": "A1-K2"
+ },
+ {
+  "de": "Kollege",
+  "article": "der",
+  "plural": "die Kollegen",
+  "bn": "সহকর্মী (পুরুষ)",
+  "chapter": "A1-K2"
+ },
+ {
+  "de": "Kollegin",
+  "article": "die",
+  "plural": "die Kolleginnen",
+  "bn": "সহকর্মী (মহিলা)",
+  "chapter": "A1-K2"
+ },
+ {
+  "de": "Musik",
+  "article": "die",
+  "plural": "-",
+  "bn": "গান / সঙ্গীত",
+  "chapter": "A1-K2"
+ },
+ {
+  "de": "Kino",
+  "article": "das",
+  "plural": "die Kinos",
+  "bn": "সিনেমা হল",
+  "chapter": "A1-K2"
+ },
+ {
+  "de": "Foto",
+  "article": "das",
+  "plural": "die Fotos",
+  "bn": "ছবি",
+  "chapter": "A1-K2"
+ },
+ {
+  "de": "Kommentar",
+  "article": "der",
+  "plural": "die Kommentare",
+  "bn": "মন্তব্য",
+  "chapter": "A1-K2"
+ },
+ {
+  "de": "Leute",
+  "article": "die",
+  "plural": "die Leute",
+  "bn": "লোকজন",
+  "chapter": "A1-K2"
+ },
+ {
+  "de": "Sensation",
+  "article": "die",
+  "plural": "die Sensationen",
+  "bn": "চমক",
+  "chapter": "A1-K2"
+ },
+ {
+  "de": "Endung",
+  "article": "die",
+  "plural": "die Endungen",
+  "bn": "শেষাংশ",
+  "chapter": "A1-K2"
  }
 ]
