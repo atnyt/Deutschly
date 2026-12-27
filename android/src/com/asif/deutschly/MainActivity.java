@@ -23,7 +23,7 @@ public class MainActivity extends Activity {
         org.json.JSONArray a=new org.json.JSONArray(new String(buf,"UTF-8"));
         WORDS=new String[a.length()];
         for(int i=0;i<a.length();i++){ org.json.JSONObject o=a.getJSONObject(i);
-            WORDS[i]=o.getString("de")+"|"+o.getString("article")+"|"+o.getString("plural")+"|"+o.getString("bn")+"|"+o.getString("chapter"); }
+            WORDS[i]=o.getString("id")+"|"+o.getString("de")+"|"+o.getString("article")+"|"+o.getString("plural")+"|"+o.getString("bn")+"|"+o.getString("chapter"); }
         }catch(Exception e){ WORDS=new String[0]; } }
     static final String[][] SOURCES={
       {"Daily Primary","Goethe-Institut A1 class",""},
@@ -42,6 +42,10 @@ public class MainActivity extends Activity {
 
     protected void onCreate(Bundle b){ super.onCreate(b);
         loadWords(); prefs=getSharedPreferences("deutschly",MODE_PRIVATE);
+        if(!prefs.getBoolean("migrated_id",false)){ SharedPreferences.Editor ed=prefs.edit();
+            for(int i=0;i<WORDS.length;i++){ int bv=prefs.getInt("bucket"+i,0);
+                if(bv!=0) ed.putInt("bucket_"+WORDS[i].split("\\|")[0],bv); }
+            ed.putBoolean("migrated_id",true); ed.apply(); }
         root=new LinearLayout(this); root.setOrientation(LinearLayout.VERTICAL); root.setBackgroundColor(BG);
         TextView title=tv("Deutschly",26,TXT,true); title.setPadding(dp(18),dp(18),dp(18),dp(2)); root.addView(title);
         TextView sub=tv("German A1  •  offline",13,DIM,false); sub.setPadding(dp(18),0,dp(18),dp(10)); root.addView(sub);
@@ -89,10 +93,10 @@ public class MainActivity extends Activity {
         body.addView(results);
         Runnable show=new Runnable(){public void run(){ results.removeAllViews(); String q=e.getText().toString().trim();
             for(String w:WORDS){ String[] f=w.split("\\|");
-                if(q.isEmpty()||norm(f[0]).contains(norm(q))||norm2(f[0]).contains(norm2(q))||f[3].contains(q)){
-                    LinearLayout c=card(); String head=(f[1].equals("-")?"":f[1]+" ")+f[0];
+                if(q.isEmpty()||norm(f[1]).contains(norm(q))||norm2(f[1]).contains(norm2(q))||f[4].contains(q)){
+                    LinearLayout c=card(); String head=(f[2].equals("-")?"":f[2]+" ")+f[1];
                     c.addView(tv(head,18,TXT,true));
-                    c.addView(tv(f[3]+(f[2].equals("-")?"":"   •   "+f[2])+"   •   "+f[4],14,MUT,false));
+                    c.addView(tv(f[4]+(f[3].equals("-")?"":"   •   "+f[3])+"   •   "+f[5],14,MUT,false));
                     results.addView(c); } } }};
         e.addTextChangedListener(new TextWatcher(){ public void afterTextChanged(Editable s){show.run();}
             public void beforeTextChanged(CharSequence s,int a,int b,int c){}
@@ -103,12 +107,12 @@ public class MainActivity extends Activity {
     int cardIdx=0; boolean cardShow=false;
     void cards(){
         int learned=0, wrong=0;
-        for(int i=0;i<WORDS.length;i++){ int b=prefs.getInt("bucket"+i,0); if(b==2)learned++; if(b==1)wrong++; }
+        for(int i=0;i<WORDS.length;i++){ int b=prefs.getInt("bucket_"+WORDS[i].split("\\|")[0],0); if(b==2)learned++; if(b==1)wrong++; }
         body.addView(tv("Flashcards  •  learned "+learned+"  •  again "+wrong+"  •  total "+WORDS.length,13,DIM,false));
         final String[] f=WORDS[cardIdx].split("\\|");
         LinearLayout c=card(); c.setGravity(Gravity.CENTER);
-        TextView big=tv((f[1].equals("-")?"":f[1]+" ")+f[0],30,TXT,true); big.setGravity(Gravity.CENTER); c.addView(big);
-        TextView ans=tv(cardShow? f[3]+(f[2].equals("-")?"":"  •  "+f[2]) : "Tap to see meaning",16,MUT,false);
+        TextView big=tv((f[2].equals("-")?"":f[2]+" ")+f[1],30,TXT,true); big.setGravity(Gravity.CENTER); c.addView(big);
+        TextView ans=tv(cardShow? f[4]+(f[3].equals("-")?"":"  •  "+f[3]) : "Tap to see meaning",16,MUT,false);
         ans.setGravity(Gravity.CENTER); c.addView(ans);
         c.setOnClickListener(new View.OnClickListener(){public void onClick(View v){cardShow=!cardShow; render();}});
         body.addView(c);
@@ -117,8 +121,8 @@ public class MainActivity extends Activity {
         for(int i=0;i<3;i++){ final int k=i; Button btn=new Button(this); btn.setText(labels[i]);
             btn.setBackgroundColor(CARD); btn.setTextColor(TXT);
             btn.setOnClickListener(new View.OnClickListener(){public void onClick(View v){
-                if(k==0)prefs.edit().putInt("bucket"+cardIdx,1).apply();
-                if(k==1)prefs.edit().putInt("bucket"+cardIdx,2).apply();
+                if(k==0)prefs.edit().putInt("bucket_"+WORDS[cardIdx].split("\\|")[0],1).apply();
+                if(k==1)prefs.edit().putInt("bucket_"+WORDS[cardIdx].split("\\|")[0],2).apply();
                 cardIdx=(cardIdx+1)%WORDS.length; cardShow=false; render(); }});
             row.addView(btn,new LinearLayout.LayoutParams(0,-2,1)); }
         body.addView(row);
@@ -127,7 +131,7 @@ public class MainActivity extends Activity {
     int examIdx=0, examScore=0, examDone=0; String examMsg="";
     java.util.List<String[]> examWords(){
         java.util.List<String[]> l=new java.util.ArrayList<String[]>();
-        for(String w:WORDS){ String[] f=w.split("\\|"); if(!f[1].equals("-")) l.add(f); }
+        for(String w:WORDS){ String[] f=w.split("\\|"); if(!f[2].equals("-")) l.add(f); }
         return l; }
     void exam(){
         java.util.List<String[]> l=examWords();
@@ -141,15 +145,15 @@ public class MainActivity extends Activity {
                 examIdx=0; examScore=0; examDone=0; examMsg=""; render(); }});
             c.addView(b); body.addView(c); return; }
         final String[] f=l.get(examIdx%l.size());
-        LinearLayout c=card(); TextView big=tv("___ "+f[0],28,TXT,true); big.setGravity(Gravity.CENTER);
-        c.addView(big); c.addView(tv(f[3],14,MUT,false)); body.addView(c);
+        LinearLayout c=card(); TextView big=tv("___ "+f[1],28,TXT,true); big.setGravity(Gravity.CENTER);
+        c.addView(big); c.addView(tv(f[4],14,MUT,false)); body.addView(c);
         LinearLayout row=new LinearLayout(this);
         for(String a:new String[]{"der","die","das"}){ final String ans=a;
             Button btn=new Button(this); btn.setText(a); btn.setBackgroundColor(CARD); btn.setTextColor(TXT);
             btn.setOnClickListener(new View.OnClickListener(){public void onClick(View v){
                 examDone++;
-                if(ans.equals(f[1])){ examScore++; examMsg="Correct: "+f[1]+" "+f[0]; }
-                else examMsg="Wrong. Correct: "+f[1]+" "+f[0]+" ("+f[3]+")";
+                if(ans.equals(f[2])){ examScore++; examMsg="Correct: "+f[2]+" "+f[1]; }
+                else examMsg="Wrong. Correct: "+f[2]+" "+f[1]+" ("+f[4]+")";
                 examIdx++; render(); }});
             row.addView(btn,new LinearLayout.LayoutParams(0,-2,1)); }
         body.addView(row);

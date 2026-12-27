@@ -1,12 +1,14 @@
 [
  {
-  "de": ";\n    SharedPreferences prefs;\n    // de",
-  "article": "article",
-  "plural": "plural",
-  "bn": "bn",
-  "chapter": "chapter\n    static final String[] WORDS={\n      "
+  "id": "a1_k1_001",
+  "de": "Tisch",
+  "article": "der",
+  "plural": "die Tische",
+  "bn": "টেবিল",
+  "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_002",
   "de": "Stuhl",
   "article": "der",
   "plural": "die Stühle",
@@ -14,6 +16,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_003",
   "de": "Haus",
   "article": "das",
   "plural": "die Häuser",
@@ -21,6 +24,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_004",
   "de": "Wasser",
   "article": "das",
   "plural": "-",
@@ -28,6 +32,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_005",
   "de": "Buch",
   "article": "das",
   "plural": "die Bücher",
@@ -35,6 +40,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_006",
   "de": "Schule",
   "article": "die",
   "plural": "die Schulen",
@@ -42,6 +48,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_007",
   "de": "Stadt",
   "article": "die",
   "plural": "die Städte",
@@ -49,6 +56,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_008",
   "de": "Mann",
   "article": "der",
   "plural": "die Männer",
@@ -56,6 +64,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_009",
   "de": "Frau",
   "article": "die",
   "plural": "die Frauen",
@@ -63,6 +72,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_010",
   "de": "Kind",
   "article": "das",
   "plural": "die Kinder",
@@ -70,6 +80,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_011",
   "de": "Tag",
   "article": "der",
   "plural": "die Tage",
@@ -77,6 +88,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_012",
   "de": "Nacht",
   "article": "die",
   "plural": "die Nächte",
@@ -84,6 +96,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_013",
   "de": "Morgen",
   "article": "der",
   "plural": "die Morgen",
@@ -91,6 +104,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_014",
   "de": "Abend",
   "article": "der",
   "plural": "die Abende",
@@ -98,6 +112,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_015",
   "de": "Essen",
   "article": "das",
   "plural": "-",
@@ -105,6 +120,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_016",
   "de": "Brot",
   "article": "das",
   "plural": "die Brote",
@@ -112,6 +128,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_017",
   "de": "Kaffee",
   "article": "der",
   "plural": "-",
@@ -119,6 +136,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_018",
   "de": "Tee",
   "article": "der",
   "plural": "die Tees",
@@ -126,6 +144,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_019",
   "de": "Auto",
   "article": "das",
   "plural": "die Autos",
@@ -133,6 +152,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_020",
   "de": "Straße",
   "article": "die",
   "plural": "die Straßen",
@@ -140,6 +160,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_021",
   "de": "Tür",
   "article": "die",
   "plural": "die Türen",
@@ -147,6 +168,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_022",
   "de": "Fenster",
   "article": "das",
   "plural": "die Fenster",
@@ -154,6 +176,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_023",
   "de": "Zimmer",
   "article": "das",
   "plural": "die Zimmer",
@@ -161,6 +184,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_024",
   "de": "Bett",
   "article": "das",
   "plural": "die Betten",
@@ -168,6 +192,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_025",
   "de": "Handy",
   "article": "das",
   "plural": "die Handys",
@@ -175,6 +200,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_026",
   "de": "Computer",
   "article": "der",
   "plural": "die Computer",
@@ -182,6 +208,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_027",
   "de": "Arbeit",
   "article": "die",
   "plural": "die Arbeiten",
@@ -189,6 +216,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_028",
   "de": "Zeit",
   "article": "die",
   "plural": "die Zeiten",
@@ -196,6 +224,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_029",
   "de": "Geld",
   "article": "das",
   "plural": "-",
@@ -203,6 +232,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_030",
   "de": "Name",
   "article": "der",
   "plural": "die Namen",
@@ -210,6 +240,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_031",
   "de": "Land",
   "article": "das",
   "plural": "die Länder",
@@ -217,6 +248,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_032",
   "de": "Sprache",
   "article": "die",
   "plural": "die Sprachen",
@@ -224,6 +256,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_033",
   "de": "Freund",
   "article": "der",
   "plural": "die Freunde",
@@ -231,6 +264,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_034",
   "de": "Familie",
   "article": "die",
   "plural": "die Familien",
@@ -238,6 +272,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_035",
   "de": "Mutter",
   "article": "die",
   "plural": "die Mütter",
@@ -245,6 +280,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_036",
   "de": "Vater",
   "article": "der",
   "plural": "die Väter",
@@ -252,6 +288,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_037",
   "de": "Bruder",
   "article": "der",
   "plural": "die Brüder",
@@ -259,6 +296,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_038",
   "de": "Schwester",
   "article": "die",
   "plural": "die Schwestern",
@@ -266,6 +304,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_039",
   "de": "groß",
   "article": "-",
   "plural": "-",
@@ -273,6 +312,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_040",
   "de": "klein",
   "article": "-",
   "plural": "-",
@@ -280,6 +320,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_041",
   "de": "gut",
   "article": "-",
   "plural": "-",
@@ -287,6 +328,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_042",
   "de": "neu",
   "article": "-",
   "plural": "-",
@@ -294,6 +336,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_043",
   "de": "alt",
   "article": "-",
   "plural": "-",
@@ -301,6 +344,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_044",
   "de": "schön",
   "article": "-",
   "plural": "-",
@@ -308,6 +352,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_045",
   "de": "heute",
   "article": "-",
   "plural": "-",
@@ -315,6 +360,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_046",
   "de": "morgen",
   "article": "-",
   "plural": "-",
@@ -322,6 +368,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_047",
   "de": "gestern",
   "article": "-",
   "plural": "-",
@@ -329,6 +376,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_048",
   "de": "Autobahn",
   "article": "die",
   "plural": "die Autobahnen",
@@ -336,6 +384,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_049",
   "de": "Butterbrot",
   "article": "das",
   "plural": "die Butterbrote",
@@ -343,6 +392,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_050",
   "de": "Flasche",
   "article": "die",
   "plural": "die Flaschen",
@@ -350,6 +400,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_051",
   "de": "Handtuch",
   "article": "das",
   "plural": "die Handtücher",
@@ -357,6 +408,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_052",
   "de": "Kindergarten",
   "article": "der",
   "plural": "die Kindergärten",
@@ -364,6 +416,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_053",
   "de": "Koffer",
   "article": "der",
   "plural": "die Koffer",
@@ -371,6 +424,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_054",
   "de": "Nudel",
   "article": "die",
   "plural": "die Nudeln",
@@ -378,6 +432,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_055",
   "de": "Würstchen",
   "article": "das",
   "plural": "die Würstchen",
@@ -385,6 +440,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k1_056",
   "de": "Wort",
   "article": "das",
   "plural": "die Wörter",
@@ -392,6 +448,7 @@
   "chapter": "A1-K1"
  },
  {
+  "id": "a1_k2_057",
   "de": "Freundin",
   "article": "die",
   "plural": "die Freundinnen",
@@ -399,6 +456,7 @@
   "chapter": "A1-K2"
  },
  {
+  "id": "a1_k2_058",
   "de": "Kollege",
   "article": "der",
   "plural": "die Kollegen",
@@ -406,6 +464,7 @@
   "chapter": "A1-K2"
  },
  {
+  "id": "a1_k2_059",
   "de": "Kollegin",
   "article": "die",
   "plural": "die Kolleginnen",
@@ -413,6 +472,7 @@
   "chapter": "A1-K2"
  },
  {
+  "id": "a1_k2_060",
   "de": "Musik",
   "article": "die",
   "plural": "-",
@@ -420,6 +480,7 @@
   "chapter": "A1-K2"
  },
  {
+  "id": "a1_k2_061",
   "de": "Kino",
   "article": "das",
   "plural": "die Kinos",
@@ -427,6 +488,7 @@
   "chapter": "A1-K2"
  },
  {
+  "id": "a1_k2_062",
   "de": "Foto",
   "article": "das",
   "plural": "die Fotos",
@@ -434,6 +496,7 @@
   "chapter": "A1-K2"
  },
  {
+  "id": "a1_k2_063",
   "de": "Kommentar",
   "article": "der",
   "plural": "die Kommentare",
@@ -441,6 +504,7 @@
   "chapter": "A1-K2"
  },
  {
+  "id": "a1_k2_064",
   "de": "Leute",
   "article": "die",
   "plural": "die Leute",
@@ -448,6 +512,7 @@
   "chapter": "A1-K2"
  },
  {
+  "id": "a1_k2_065",
   "de": "Sensation",
   "article": "die",
   "plural": "die Sensationen",
@@ -455,6 +520,7 @@
   "chapter": "A1-K2"
  },
  {
+  "id": "a1_k2_066",
   "de": "Endung",
   "article": "die",
   "plural": "die Endungen",
