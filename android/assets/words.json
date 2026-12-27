@@ -1390,5 +1390,1125 @@
   "plural": "die Partys",
   "bn": "পার্টি",
   "chapter": "A1-K5"
+ },
+ {
+  "id": "a1_k6_175",
+  "de": "Fitness-Studio",
+  "article": "das",
+  "plural": "die Fitness-Studios",
+  "bn": "জিম",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_176",
+  "de": "Fahrradtour",
+  "article": "die",
+  "plural": "die Fahrradtouren",
+  "bn": "সাইকেল ভ্রমণ",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_177",
+  "de": "Picknick",
+  "article": "das",
+  "plural": "die Picknicks",
+  "bn": "পিকনিক",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_178",
+  "de": "Überraschung",
+  "article": "die",
+  "plural": "die Überraschungen",
+  "bn": "চমক",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_179",
+  "de": "Datum",
+  "article": "das",
+  "plural": "die Daten",
+  "bn": "তারিখ",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_180",
+  "de": "Ausflug",
+  "article": "der",
+  "plural": "die Ausflüge",
+  "bn": "ভ্রমণ",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_181",
+  "de": "Geschenk",
+  "article": "das",
+  "plural": "die Geschenke",
+  "bn": "উপহার",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_182",
+  "de": "Treffpunkt",
+  "article": "der",
+  "plural": "die Treffpunkte",
+  "bn": "দেখা করার জায়গা",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_183",
+  "de": "Fest",
+  "article": "das",
+  "plural": "die Feste",
+  "bn": "উৎসব",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_184",
+  "de": "Mail",
+  "article": "die",
+  "plural": "die Mails",
+  "bn": "ইমেইল",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_185",
+  "de": "Bestellung",
+  "article": "die",
+  "plural": "die Bestellungen",
+  "bn": "অর্ডার",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_186",
+  "de": "Teil",
+  "article": "der",
+  "plural": "die Teile",
+  "bn": "অংশ",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_187",
+  "de": "Salami",
+  "article": "die",
+  "plural": "die Salamis",
+  "bn": "সালামি",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_188",
+  "de": "Speisekarte",
+  "article": "die",
+  "plural": "die Speisekarten",
+  "bn": "মেনু",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_189",
+  "de": "Gabel",
+  "article": "die",
+  "plural": "die Gabeln",
+  "bn": "কাঁটা চামচ",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_190",
+  "de": "Löffel",
+  "article": "der",
+  "plural": "die Löffel",
+  "bn": "চামচ",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_191",
+  "de": "Messer",
+  "article": "das",
+  "plural": "die Messer",
+  "bn": "ছুরি",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_192",
+  "de": "Tasse",
+  "article": "die",
+  "plural": "die Tassen",
+  "bn": "কাপ",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_193",
+  "de": "Teller",
+  "article": "der",
+  "plural": "die Teller",
+  "bn": "প্লেট",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k6_194",
+  "de": "Besuch",
+  "article": "der",
+  "plural": "die Besuche",
+  "bn": "সাক্ষাৎ",
+  "chapter": "A1-K6"
+ },
+ {
+  "id": "a1_k7_195",
+  "de": "Paket",
+  "article": "das",
+  "plural": "die Pakete",
+  "bn": "পার্সেল",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_196",
+  "de": "Nachbar",
+  "article": "der",
+  "plural": "die Nachbarn",
+  "bn": "প্রতিবেশী",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_197",
+  "de": "Blog",
+  "article": "der",
+  "plural": "die Blogs",
+  "bn": "ব্লগ",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_198",
+  "de": "Fehler",
+  "article": "der",
+  "plural": "die Fehler",
+  "bn": "ভুল",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_199",
+  "de": "Lied",
+  "article": "das",
+  "plural": "die Lieder",
+  "bn": "গান",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_200",
+  "de": "Pause",
+  "article": "die",
+  "plural": "die Pausen",
+  "bn": "বিরতি",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_201",
+  "de": "Praktikum",
+  "article": "das",
+  "plural": "die Praktika",
+  "bn": "ইন্টার্নশিপ",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_202",
+  "de": "Mitarbeiter",
+  "article": "der",
+  "plural": "die Mitarbeiter",
+  "bn": "কর্মী",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_203",
+  "de": "Urlaub",
+  "article": "der",
+  "plural": "die Urlaube",
+  "bn": "ছুটি",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_204",
+  "de": "Automat",
+  "article": "der",
+  "plural": "die Automaten",
+  "bn": "মেশিন",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_205",
+  "de": "Konto",
+  "article": "das",
+  "plural": "die Konten",
+  "bn": "অ্যাকাউন্ট",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_206",
+  "de": "Kreditkarte",
+  "article": "die",
+  "plural": "die Kreditkarten",
+  "bn": "ক্রেডিট কার্ড",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_207",
+  "de": "Bericht",
+  "article": "der",
+  "plural": "die Berichte",
+  "bn": "রিপোর্ট",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_208",
+  "de": "Zufall",
+  "article": "der",
+  "plural": "die Zufälle",
+  "bn": "কাকতাল",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_209",
+  "de": "Zahnarzt",
+  "article": "der",
+  "plural": "die Zahnärzte",
+  "bn": "দাঁতের ডাক্তার",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_210",
+  "de": "Bäcker",
+  "article": "der",
+  "plural": "die Bäcker",
+  "bn": "রুটি বিক্রেতা",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_211",
+  "de": "Datei",
+  "article": "die",
+  "plural": "die Dateien",
+  "bn": "ফাইল",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_212",
+  "de": "Passwort",
+  "article": "das",
+  "plural": "die Passwörter",
+  "bn": "পাসওয়ার্ড",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_213",
+  "de": "Brief",
+  "article": "der",
+  "plural": "die Briefe",
+  "bn": "চিঠি",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k7_214",
+  "de": "Mitglied",
+  "article": "das",
+  "plural": "die Mitglieder",
+  "bn": "সদস্য",
+  "chapter": "A1-K7"
+ },
+ {
+  "id": "a1_k8_215",
+  "de": "Bett",
+  "article": "das",
+  "plural": "die Betten",
+  "bn": "বিছানা",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_216",
+  "de": "Süßigkeit",
+  "article": "die",
+  "plural": "die Süßigkeiten",
+  "bn": "মিষ্টি",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_217",
+  "de": "Sprachnachricht",
+  "article": "die",
+  "plural": "die Sprachnachrichten",
+  "bn": "ভয়েস মেসেজ",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_218",
+  "de": "Comic",
+  "article": "der",
+  "plural": "die Comics",
+  "bn": "কমিক",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_219",
+  "de": "Fenster",
+  "article": "das",
+  "plural": "die Fenster",
+  "bn": "জানালা",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_220",
+  "de": "Größe",
+  "article": "die",
+  "plural": "die Größen",
+  "bn": "আকার",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_221",
+  "de": "Bauch",
+  "article": "der",
+  "plural": "die Bäuche",
+  "bn": "পেট",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_222",
+  "de": "Bein",
+  "article": "das",
+  "plural": "die Beine",
+  "bn": "পা",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_223",
+  "de": "Finger",
+  "article": "der",
+  "plural": "die Finger",
+  "bn": "আঙুল",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_224",
+  "de": "Fuß",
+  "article": "der",
+  "plural": "die Füße",
+  "bn": "পায়ের পাতা",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_225",
+  "de": "Hals",
+  "article": "der",
+  "plural": "die Hälse",
+  "bn": "গলা",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_226",
+  "de": "Hand",
+  "article": "die",
+  "plural": "die Hände",
+  "bn": "হাত",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_227",
+  "de": "Knie",
+  "article": "das",
+  "plural": "die Knie",
+  "bn": "হাঁটু",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_228",
+  "de": "Kopf",
+  "article": "der",
+  "plural": "die Köpfe",
+  "bn": "মাথা",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_229",
+  "de": "Körper",
+  "article": "der",
+  "plural": "die Körper",
+  "bn": "শরীর",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_230",
+  "de": "Rücken",
+  "article": "der",
+  "plural": "die Rücken",
+  "bn": "পিঠ",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_231",
+  "de": "Auge",
+  "article": "das",
+  "plural": "die Augen",
+  "bn": "চোখ",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_232",
+  "de": "Gesicht",
+  "article": "das",
+  "plural": "die Gesichter",
+  "bn": "মুখ",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_233",
+  "de": "Haar",
+  "article": "das",
+  "plural": "die Haare",
+  "bn": "চুল",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k8_234",
+  "de": "Nase",
+  "article": "die",
+  "plural": "die Nasen",
+  "bn": "নাক",
+  "chapter": "A1-K8"
+ },
+ {
+  "id": "a1_k9_235",
+  "de": "Arbeitszimmer",
+  "article": "das",
+  "plural": "die Arbeitszimmer",
+  "bn": "কাজের ঘর",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_236",
+  "de": "Bad",
+  "article": "das",
+  "plural": "die Bäder",
+  "bn": "বাথরুম",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_237",
+  "de": "Balkon",
+  "article": "der",
+  "plural": "die Balkone",
+  "bn": "বারান্দা",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_238",
+  "de": "Fernseher",
+  "article": "der",
+  "plural": "die Fernseher",
+  "bn": "টিভি",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_239",
+  "de": "Flur",
+  "article": "der",
+  "plural": "die Flure",
+  "bn": "করিডর",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_240",
+  "de": "Gerät",
+  "article": "das",
+  "plural": "die Geräte",
+  "bn": "যন্ত্র",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_241",
+  "de": "Herd",
+  "article": "der",
+  "plural": "die Herde",
+  "bn": "চুলা",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_242",
+  "de": "Kaffeemaschine",
+  "article": "die",
+  "plural": "die Kaffeemaschinen",
+  "bn": "কফি মেশিন",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_243",
+  "de": "Kinderzimmer",
+  "article": "das",
+  "plural": "die Kinderzimmer",
+  "bn": "শিশুর ঘর",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_244",
+  "de": "Küche",
+  "article": "die",
+  "plural": "die Küchen",
+  "bn": "রান্নাঘর",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_245",
+  "de": "Kühlschrank",
+  "article": "der",
+  "plural": "die Kühlschränke",
+  "bn": "ফ্রিজ",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_246",
+  "de": "Lampe",
+  "article": "die",
+  "plural": "die Lampen",
+  "bn": "বাতি",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_247",
+  "de": "Regal",
+  "article": "das",
+  "plural": "die Regale",
+  "bn": "তাক",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_248",
+  "de": "Schlafzimmer",
+  "article": "das",
+  "plural": "die Schlafzimmer",
+  "bn": "শোবার ঘর",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_249",
+  "de": "Schrank",
+  "article": "der",
+  "plural": "die Schränke",
+  "bn": "আলমারি",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_250",
+  "de": "Schreibtisch",
+  "article": "der",
+  "plural": "die Schreibtische",
+  "bn": "লেখার টেবিল",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_251",
+  "de": "Sessel",
+  "article": "der",
+  "plural": "die Sessel",
+  "bn": "আর্মচেয়ার",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_252",
+  "de": "Sofa",
+  "article": "das",
+  "plural": "die Sofas",
+  "bn": "সোফা",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_253",
+  "de": "Stuhl",
+  "article": "der",
+  "plural": "die Stühle",
+  "bn": "চেয়ার",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k9_254",
+  "de": "Wohnung",
+  "article": "die",
+  "plural": "die Wohnungen",
+  "bn": "বাসা",
+  "chapter": "A1-K9"
+ },
+ {
+  "id": "a1_k10_255",
+  "de": "Heft",
+  "article": "das",
+  "plural": "die Hefte",
+  "bn": "খাতা",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_256",
+  "de": "Studium",
+  "article": "das",
+  "plural": "die Studien",
+  "bn": "পড়াশোনা",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_257",
+  "de": "Künstler",
+  "article": "der",
+  "plural": "die Künstler",
+  "bn": "শিল্পী",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_258",
+  "de": "Arbeitsplatz",
+  "article": "der",
+  "plural": "die Arbeitsplätze",
+  "bn": "কর্মস্থল",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_259",
+  "de": "Baustelle",
+  "article": "die",
+  "plural": "die Baustellen",
+  "bn": "নির্মাণস্থল",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_260",
+  "de": "Kaufhaus",
+  "article": "das",
+  "plural": "die Kaufhäuser",
+  "bn": "ডিপার্টমেন্ট স্টোর",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_261",
+  "de": "Werkstatt",
+  "article": "die",
+  "plural": "die Werkstätten",
+  "bn": "ওয়ার্কশপ",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_262",
+  "de": "Karriere",
+  "article": "die",
+  "plural": "die Karrieren",
+  "bn": "ক্যারিয়ার",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_263",
+  "de": "Punkt",
+  "article": "der",
+  "plural": "die Punkte",
+  "bn": "পয়েন্ট",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_264",
+  "de": "Feierabend",
+  "article": "der",
+  "plural": "die Feierabende",
+  "bn": "কাজ শেষের সময়",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_265",
+  "de": "Projekt",
+  "article": "das",
+  "plural": "die Projekte",
+  "bn": "প্রকল্প",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_266",
+  "de": "Semester",
+  "article": "das",
+  "plural": "die Semester",
+  "bn": "সেমিস্টার",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_267",
+  "de": "Prüfung",
+  "article": "die",
+  "plural": "die Prüfungen",
+  "bn": "পরীক্ষা",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_268",
+  "de": "Studio",
+  "article": "das",
+  "plural": "die Studios",
+  "bn": "স্টুডিও",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_269",
+  "de": "Liste",
+  "article": "die",
+  "plural": "die Listen",
+  "bn": "তালিকা",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_270",
+  "de": "Aufgabe",
+  "article": "die",
+  "plural": "die Aufgaben",
+  "bn": "কাজ",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_271",
+  "de": "Bewerbung",
+  "article": "die",
+  "plural": "die Bewerbungen",
+  "bn": "আবেদন",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_272",
+  "de": "Ehefrau",
+  "article": "die",
+  "plural": "die Ehefrauen",
+  "bn": "স্ত্রী",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_273",
+  "de": "Ehemann",
+  "article": "der",
+  "plural": "die Ehemänner",
+  "bn": "স্বামী",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k10_274",
+  "de": "Job",
+  "article": "der",
+  "plural": "die Jobs",
+  "bn": "চাকরি",
+  "chapter": "A1-K10"
+ },
+ {
+  "id": "a1_k11_275",
+  "de": "Jacke",
+  "article": "die",
+  "plural": "die Jacken",
+  "bn": "জ্যাকেট",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_276",
+  "de": "Hemd",
+  "article": "das",
+  "plural": "die Hemden",
+  "bn": "শার্ট",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_277",
+  "de": "Hose",
+  "article": "die",
+  "plural": "die Hosen",
+  "bn": "প্যান্ট",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_278",
+  "de": "Rock",
+  "article": "der",
+  "plural": "die Röcke",
+  "bn": "স্কার্ট",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_279",
+  "de": "T-Shirt",
+  "article": "das",
+  "plural": "die T-Shirts",
+  "bn": "টি-শার্ট",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_280",
+  "de": "Geschichte",
+  "article": "die",
+  "plural": "die Geschichten",
+  "bn": "গল্প",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_281",
+  "de": "Anzug",
+  "article": "der",
+  "plural": "die Anzüge",
+  "bn": "স্যুট",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_282",
+  "de": "Kleid",
+  "article": "das",
+  "plural": "die Kleider",
+  "bn": "পোশাক",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_283",
+  "de": "Krawatte",
+  "article": "die",
+  "plural": "die Krawatten",
+  "bn": "টাই",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_284",
+  "de": "Pullover",
+  "article": "der",
+  "plural": "die Pullover",
+  "bn": "সোয়েটার",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_285",
+  "de": "Bluse",
+  "article": "die",
+  "plural": "die Blusen",
+  "bn": "ব্লাউজ",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_286",
+  "de": "Mantel",
+  "article": "der",
+  "plural": "die Mäntel",
+  "bn": "কোট",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_287",
+  "de": "Mütze",
+  "article": "die",
+  "plural": "die Mützen",
+  "bn": "টুপি",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_288",
+  "de": "Schuh",
+  "article": "der",
+  "plural": "die Schuhe",
+  "bn": "জুতা",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_289",
+  "de": "Stiefel",
+  "article": "der",
+  "plural": "die Stiefel",
+  "bn": "বুট",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_290",
+  "de": "Tasche",
+  "article": "die",
+  "plural": "die Taschen",
+  "bn": "ব্যাগ",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_291",
+  "de": "Laden",
+  "article": "der",
+  "plural": "die Läden",
+  "bn": "দোকান",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_292",
+  "de": "Entscheidung",
+  "article": "die",
+  "plural": "die Entscheidungen",
+  "bn": "সিদ্ধান্ত",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_293",
+  "de": "Hut",
+  "article": "der",
+  "plural": "die Hüte",
+  "bn": "টুপি",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k11_294",
+  "de": "Schal",
+  "article": "der",
+  "plural": "die Schals",
+  "bn": "স্কার্ফ",
+  "chapter": "A1-K11"
+ },
+ {
+  "id": "a1_k12_295",
+  "de": "Badeurlaub",
+  "article": "der",
+  "plural": "die Badeurlaube",
+  "bn": "সমুদ্র ছুটি",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_296",
+  "de": "Stadturlaub",
+  "article": "der",
+  "plural": "die Stadturlaube",
+  "bn": "শহর ছুটি",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_297",
+  "de": "Badeanzug",
+  "article": "der",
+  "plural": "die Badeanzüge",
+  "bn": "সাঁতারের পোশাক",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_298",
+  "de": "Badehose",
+  "article": "die",
+  "plural": "die Badehosen",
+  "bn": "সাঁতারের প্যান্ট",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_299",
+  "de": "Bikini",
+  "article": "der",
+  "plural": "die Bikinis",
+  "bn": "বিকিনি",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_300",
+  "de": "Handschuh",
+  "article": "der",
+  "plural": "die Handschuhe",
+  "bn": "দস্তানা",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_301",
+  "de": "Handtasche",
+  "article": "die",
+  "plural": "die Handtaschen",
+  "bn": "হ্যান্ডব্যাগ",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_302",
+  "de": "Helm",
+  "article": "der",
+  "plural": "die Helme",
+  "bn": "হেলমেট",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_303",
+  "de": "Regenjacke",
+  "article": "die",
+  "plural": "die Regenjacken",
+  "bn": "বৃষ্টির জ্যাকেট",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_304",
+  "de": "Regenschirm",
+  "article": "der",
+  "plural": "die Regenschirme",
+  "bn": "ছাতা",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_305",
+  "de": "Reiseführer",
+  "article": "der",
+  "plural": "die Reiseführer",
+  "bn": "ভ্রমণ গাইড",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_306",
+  "de": "Reisetasche",
+  "article": "die",
+  "plural": "die Reisetaschen",
+  "bn": "ভ্রমণ ব্যাগ",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_307",
+  "de": "Schlafsack",
+  "article": "der",
+  "plural": "die Schlafsäcke",
+  "bn": "স্লিপিং ব্যাগ",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_308",
+  "de": "Seife",
+  "article": "die",
+  "plural": "die Seifen",
+  "bn": "সাবান",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_309",
+  "de": "Sonnenbrille",
+  "article": "die",
+  "plural": "die Sonnenbrillen",
+  "bn": "রোদচশমা",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_310",
+  "de": "Winterjacke",
+  "article": "die",
+  "plural": "die Winterjacken",
+  "bn": "শীতের জ্যাকেট",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_311",
+  "de": "Zelt",
+  "article": "das",
+  "plural": "die Zelte",
+  "bn": "তাঁবু",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_312",
+  "de": "Ausweis",
+  "article": "der",
+  "plural": "die Ausweise",
+  "bn": "পরিচয়পত্র",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_313",
+  "de": "Pass",
+  "article": "der",
+  "plural": "die Pässe",
+  "bn": "পাসপোর্ট",
+  "chapter": "A1-K12"
+ },
+ {
+  "id": "a1_k12_314",
+  "de": "Rezeption",
+  "article": "die",
+  "plural": "die Rezeptionen",
+  "bn": "রিসেপশন",
+  "chapter": "A1-K12"
  }
 ]
