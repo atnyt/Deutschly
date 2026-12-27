@@ -526,5 +526,293 @@
   "plural": "die Endungen",
   "bn": "শেষাংশ",
   "chapter": "A1-K2"
+ },
+ {
+  "id": "a1_k3_067",
+  "de": "Stadttour",
+  "article": "die",
+  "plural": "die Stadttouren",
+  "bn": "শহর ভ্রমণ",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_068",
+  "de": "Station",
+  "article": "die",
+  "plural": "die Stationen",
+  "bn": "স্টেশন",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_069",
+  "de": "Bahnhof",
+  "article": "der",
+  "plural": "die Bahnhöfe",
+  "bn": "রেল স্টেশন",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_070",
+  "de": "Besucher",
+  "article": "der",
+  "plural": "die Besucher",
+  "bn": "দর্শনার্থী",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_071",
+  "de": "Kirche",
+  "article": "die",
+  "plural": "die Kirchen",
+  "bn": "গির্জা",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_072",
+  "de": "Konzert",
+  "article": "das",
+  "plural": "die Konzerte",
+  "bn": "কনসার্ট",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_073",
+  "de": "Rathaus",
+  "article": "das",
+  "plural": "die Rathäuser",
+  "bn": "টাউন হল",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_074",
+  "de": "Turm",
+  "article": "der",
+  "plural": "die Türme",
+  "bn": "টাওয়ার",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_075",
+  "de": "Fluss",
+  "article": "der",
+  "plural": "die Flüsse",
+  "bn": "নদী",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_076",
+  "de": "Hafen",
+  "article": "der",
+  "plural": "die Häfen",
+  "bn": "বন্দর",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_077",
+  "de": "Meer",
+  "article": "das",
+  "plural": "die Meere",
+  "bn": "সাগর",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_078",
+  "de": "Mensch",
+  "article": "der",
+  "plural": "die Menschen",
+  "bn": "মানুষ",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_079",
+  "de": "Schiff",
+  "article": "das",
+  "plural": "die Schiffe",
+  "bn": "জাহাজ",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_080",
+  "de": "Zug",
+  "article": "der",
+  "plural": "die Züge",
+  "bn": "ট্রেন",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_081",
+  "de": "Brücke",
+  "article": "die",
+  "plural": "die Brücken",
+  "bn": "সেতু",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_082",
+  "de": "Ort",
+  "article": "der",
+  "plural": "die Orte",
+  "bn": "জায়গা",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_083",
+  "de": "Hotel",
+  "article": "das",
+  "plural": "die Hotels",
+  "bn": "হোটেল",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_084",
+  "de": "Weg",
+  "article": "der",
+  "plural": "die Wege",
+  "bn": "পথ",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_085",
+  "de": "Lösung",
+  "article": "die",
+  "plural": "die Lösungen",
+  "bn": "সমাধান",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_086",
+  "de": "Plan",
+  "article": "der",
+  "plural": "die Pläne",
+  "bn": "পরিকল্পনা",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_087",
+  "de": "See",
+  "article": "der",
+  "plural": "die Seen",
+  "bn": "হ্রদ",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_088",
+  "de": "Gruppe",
+  "article": "die",
+  "plural": "die Gruppen",
+  "bn": "দল",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_089",
+  "de": "Fahrrad",
+  "article": "das",
+  "plural": "die Fahrräder",
+  "bn": "সাইকেল",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_090",
+  "de": "U-Bahn",
+  "article": "die",
+  "plural": "die U-Bahnen",
+  "bn": "মেট্রো",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_091",
+  "de": "Flugzeug",
+  "article": "das",
+  "plural": "die Flugzeuge",
+  "bn": "বিমান",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_092",
+  "de": "Straßenbahn",
+  "article": "die",
+  "plural": "die Straßenbahnen",
+  "bn": "ট্রাম",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_093",
+  "de": "Bild",
+  "article": "das",
+  "plural": "die Bilder",
+  "bn": "ছবি",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_094",
+  "de": "Fahrkarte",
+  "article": "die",
+  "plural": "die Fahrkarten",
+  "bn": "টিকিট",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_095",
+  "de": "Markt",
+  "article": "der",
+  "plural": "die Märkte",
+  "bn": "বাজার",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_096",
+  "de": "Park",
+  "article": "der",
+  "plural": "die Parks",
+  "bn": "পার্ক",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_097",
+  "de": "Ziel",
+  "article": "das",
+  "plural": "die Ziele",
+  "bn": "লক্ষ্য",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_098",
+  "de": "Chor",
+  "article": "der",
+  "plural": "die Chöre",
+  "bn": "গায়কদল",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_099",
+  "de": "Gast",
+  "article": "der",
+  "plural": "die Gäste",
+  "bn": "অতিথি",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_100",
+  "de": "Monat",
+  "article": "der",
+  "plural": "die Monate",
+  "bn": "মাস",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_101",
+  "de": "Jahreszeit",
+  "article": "die",
+  "plural": "die Jahreszeiten",
+  "bn": "ঋতু",
+  "chapter": "A1-K3"
+ },
+ {
+  "id": "a1_k3_102",
+  "de": "Plakat",
+  "article": "das",
+  "plural": "die Plakate",
+  "bn": "পোস্টার",
+  "chapter": "A1-K3"
  }
 ]
