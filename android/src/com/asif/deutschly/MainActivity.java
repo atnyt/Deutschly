@@ -40,6 +40,32 @@ public class MainActivity extends Activity {
     };
     static final String[] HOMEWORK={"Chapter 1 vocabulary","Chapter 2 vocabulary","Chapter 2 vocabulary exam preparation","Goethe class homework","Online class homework"};
 
+    static final int SELF_CODE=2;
+    void checkUpdate(){ new Thread(new Runnable(){public void run(){ try{
+        java.net.URL u=new java.net.URL("https://raw.githubusercontent.com/atnyt/Deutschly/main/version.json");
+        java.io.InputStream in=u.openStream(); java.io.ByteArrayOutputStream bo=new java.io.ByteArrayOutputStream();
+        byte[] buf=new byte[4096]; int n; while((n=in.read(buf))>0) bo.write(buf,0,n); in.close();
+        org.json.JSONObject o=new org.json.JSONObject(bo.toString("UTF-8"));
+        final int code=o.getInt("code"); final String name=o.optString("name","");
+        if(code>SELF_CODE){ runOnUiThread(new Runnable(){public void run(){
+            new android.app.AlertDialog.Builder(MainActivity.this).setTitle("Update available")
+            .setMessage("Deutschly "+name+" is ready.")
+            .setPositiveButton("Update",new DialogInterface.OnClickListener(){public void onClick(DialogInterface d,int w){ downloadUpdate(); }})
+            .setNegativeButton("Later",null).show(); }}); }
+        }catch(Exception e){} }}).start(); }
+    void downloadUpdate(){ new Thread(new Runnable(){public void run(){ try{
+        java.net.URL u=new java.net.URL("https://raw.githubusercontent.com/atnyt/Deutschly/main/releases/deutschly.apk.b64");
+        java.io.InputStream in=u.openStream(); java.io.ByteArrayOutputStream bo=new java.io.ByteArrayOutputStream();
+        byte[] buf=new byte[8192]; int n; while((n=in.read(buf))>0) bo.write(buf,0,n); in.close();
+        byte[] apk=android.util.Base64.decode(bo.toString("UTF-8"),android.util.Base64.DEFAULT);
+        java.io.File f=new java.io.File(getCacheDir(),"deutschly-update.apk");
+        java.io.FileOutputStream fo=new java.io.FileOutputStream(f); fo.write(apk); fo.close();
+        final Uri uri=Uri.parse("content://com.asif.deutschly.files/deutschly-update.apk");
+        runOnUiThread(new Runnable(){public void run(){ Intent i=new Intent(Intent.ACTION_VIEW);
+            i.setDataAndType(uri,"application/vnd.android.package-archive");
+            i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION|Intent.FLAG_ACTIVITY_NEW_TASK);
+            startActivity(i); }});
+        }catch(Exception e){} }}).start(); }
     protected void onCreate(Bundle b){ super.onCreate(b);
         loadWords(); prefs=getSharedPreferences("deutschly",MODE_PRIVATE);
         if(!prefs.getBoolean("migrated_id",false)){ SharedPreferences.Editor ed=prefs.edit();
@@ -57,7 +83,7 @@ public class MainActivity extends Activity {
             v.setGravity(Gravity.CENTER); v.setSingleLine(true); v.setPadding(0,dp(14),0,dp(14));
             final String tt=t; v.setOnClickListener(new View.OnClickListener(){public void onClick(View x){tab=tt; render(); refreshTabs(tabs);}});
             tabs.addView(v,new LinearLayout.LayoutParams(0,-2,1)); }
-        root.addView(tabs); setContentView(root); render();
+        root.addView(tabs); setContentView(root); render(); checkUpdate();
     }
     void refreshTabs(LinearLayout tabs){ String[] n={"Home","Search","Cards","Exam","Homework","Sources"};
         for(int i=0;i<6;i++){ TextView v=(TextView)tabs.getChildAt(i); v.setTextColor(n[i].equals(tab)?TXT:DIM); } }
