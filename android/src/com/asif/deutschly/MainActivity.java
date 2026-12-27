@@ -40,7 +40,7 @@ public class MainActivity extends Activity {
     };
     static final String[] HOMEWORK={"Chapter 1 vocabulary","Chapter 2 vocabulary","Chapter 2 vocabulary exam preparation","Goethe class homework","Online class homework"};
 
-    static final int SELF_CODE=2;
+    static final int SELF_CODE=3;
     void checkUpdate(){ new Thread(new Runnable(){public void run(){ try{
         java.net.URL u=new java.net.URL("https://raw.githubusercontent.com/atnyt/Deutschly/main/version.json");
         java.io.InputStream in=u.openStream(); java.io.ByteArrayOutputStream bo=new java.io.ByteArrayOutputStream();
@@ -73,7 +73,7 @@ public class MainActivity extends Activity {
                 if(bv!=0) ed.putInt("bucket_"+WORDS[i].split("\\|")[0],bv); }
             ed.putBoolean("migrated_id",true); ed.apply(); }
         root=new LinearLayout(this); root.setOrientation(LinearLayout.VERTICAL); root.setBackgroundColor(BG);
-        TextView title=tv("Deutschly",26,TXT,true); title.setPadding(dp(18),dp(18),dp(18),dp(2)); root.addView(title);
+        TextView title=tv("Deutschly",30,TXT,true); title.setPadding(dp(18),dp(18),dp(18),dp(2)); root.addView(title);
         TextView sub=tv("German A1  •  offline",13,DIM,false); sub.setPadding(dp(18),0,dp(18),dp(10)); root.addView(sub);
         ScrollView sv=new ScrollView(this); body=new LinearLayout(this); body.setOrientation(LinearLayout.VERTICAL);
         body.setPadding(dp(14),dp(4),dp(14),dp(14)); sv.addView(body);
@@ -90,9 +90,12 @@ public class MainActivity extends Activity {
     int dp(int v){ return (int)(v*getResources().getDisplayMetrics().density); }
     TextView tv(String s,int sp,int c,boolean bold){ TextView v=new TextView(this); v.setText(s); v.setTextSize(sp);
         v.setTextColor(c); if(bold)v.setTypeface(Typeface.DEFAULT_BOLD); return v; }
+    android.graphics.drawable.GradientDrawable rounded(int fill,int stroke,int radius){
+        android.graphics.drawable.GradientDrawable g=new android.graphics.drawable.GradientDrawable();
+        g.setColor(fill); g.setCornerRadius(dp(radius)); g.setStroke(dp(1),stroke); return g; }
     LinearLayout card(){ LinearLayout l=new LinearLayout(this); l.setOrientation(LinearLayout.VERTICAL);
-        l.setBackgroundColor(CARD); l.setPadding(dp(16),dp(14),dp(16),dp(14));
-        LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-1,-2); p.bottomMargin=dp(10); l.setLayoutParams(p); return l; }
+        l.setBackground(rounded(0xFF101010,0xFF2A2A2A,18)); l.setPadding(dp(18),dp(16),dp(18),dp(16));
+        LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-1,-2); p.bottomMargin=dp(12); l.setLayoutParams(p); return l; }
     void render(){ body.removeAllViews();
         if(tab.equals("Home")) home(); else if(tab.equals("Search")) search();
         else if(tab.equals("Cards")) cards(); else if(tab.equals("Exam")) exam(); else if(tab.equals("Homework")) homework(); else sources(); }
@@ -101,7 +104,7 @@ public class MainActivity extends Activity {
         c.addView(tv("Friday & Saturday",14,MUT,false)); c.addView(tv("17:45 – 22:00",20,TXT,true));
         c.addView(tv("Starts 8 January 2027  •  Netzwerk Neu A1",13,DIM,false)); body.addView(c);
         LinearLayout c2=card(); c2.addView(tv("Online class",17,TXT,true));
-        c2.addView(tv("deutsch mit shakil",14,MUT,false)); c2.addView(tv("Day & time to be added",13,DIM,false)); body.addView(c2);
+        c2.addView(tv("deutsch mit shakil",14,MUT,false)); c2.addView(tv("Recorded class  •  any time  •  within 3 months",13,DIM,false)); body.addView(c2);
         LinearLayout c3=card(); c3.addView(tv("Books & audio",17,TXT,true));
         c3.addView(tv("4 PDF books  •  A1 audio  •  transcript  •  solution",13,MUT,false));
         c3.addView(tv("Compressed copies stay on the phone, offline.",13,DIM,false)); body.addView(c3);
@@ -113,7 +116,7 @@ public class MainActivity extends Activity {
     String norm2(String s){ return norm(s).replace("ae","a").replace("oe","o").replace("ue","u").replace("ss","s"); }
     void search(){
         EditText e=new EditText(this); e.setHint("Search German or Bangla (umlaut optional)");
-        e.setTextColor(TXT); e.setHintTextColor(DIM); e.setBackgroundColor(CARD); e.setPadding(dp(14),dp(12),dp(14),dp(12));
+        e.setTextColor(TXT); e.setHintTextColor(DIM); e.setBackground(rounded(0xFF101010,0xFF2A2A2A,14)); e.setPadding(dp(14),dp(12),dp(14),dp(12));
         body.addView(e); LinearLayout results=new LinearLayout(this); results.setOrientation(LinearLayout.VERTICAL);
         LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-1,-2); p.topMargin=dp(10); results.setLayoutParams(p);
         body.addView(results);
@@ -145,7 +148,7 @@ public class MainActivity extends Activity {
         LinearLayout row=new LinearLayout(this);
         String[] labels={"Again","Learned","Next"};
         for(int i=0;i<3;i++){ final int k=i; Button btn=new Button(this); btn.setText(labels[i]);
-            btn.setBackgroundColor(CARD); btn.setTextColor(TXT);
+            btn.setBackground(rounded(0xFF1A1A1A,0xFF333333,14)); btn.setTextColor(TXT);
             btn.setOnClickListener(new View.OnClickListener(){public void onClick(View v){
                 if(k==0)prefs.edit().putInt("bucket_"+WORDS[cardIdx].split("\\|")[0],1).apply();
                 if(k==1)prefs.edit().putInt("bucket_"+WORDS[cardIdx].split("\\|")[0],2).apply();
@@ -166,7 +169,7 @@ public class MainActivity extends Activity {
         if(!examMsg.isEmpty()) body.addView(tv(examMsg,14,MUT,false));
         if(examDone>=l.size()){ LinearLayout c=card();
             c.addView(tv("Finished. Score "+examScore+" / "+l.size(),18,TXT,true));
-            Button b=new Button(this); b.setText("Start again"); b.setBackgroundColor(CARD); b.setTextColor(TXT);
+            Button b=new Button(this); b.setText("Start again"); b.setBackground(rounded(0xFF1A1A1A,0xFF333333,14)); b.setTextColor(TXT);
             b.setOnClickListener(new View.OnClickListener(){public void onClick(View v){
                 examIdx=0; examScore=0; examDone=0; examMsg=""; render(); }});
             c.addView(b); body.addView(c); return; }
@@ -175,7 +178,7 @@ public class MainActivity extends Activity {
         c.addView(big); c.addView(tv(f[4],14,MUT,false)); body.addView(c);
         LinearLayout row=new LinearLayout(this);
         for(String a:new String[]{"der","die","das"}){ final String ans=a;
-            Button btn=new Button(this); btn.setText(a); btn.setBackgroundColor(CARD); btn.setTextColor(TXT);
+            Button btn=new Button(this); btn.setText(a); btn.setBackground(rounded(0xFF1A1A1A,0xFF333333,14)); btn.setTextColor(TXT);
             btn.setOnClickListener(new View.OnClickListener(){public void onClick(View v){
                 examDone++;
                 if(ans.equals(f[2])){ examScore++; examMsg="Correct: "+f[2]+" "+f[1]; }
