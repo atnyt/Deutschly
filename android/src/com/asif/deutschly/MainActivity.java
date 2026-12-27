@@ -58,8 +58,8 @@ public class MainActivity extends Activity {
         body.setPadding(dp(14),dp(4),dp(14),dp(14)); sv.addView(body);
         root.addView(sv,new LinearLayout.LayoutParams(-1,0,1));
         LinearLayout tabs=new LinearLayout(this); tabs.setBackgroundColor(CARD);
-        for(String t:new String[]{"Home","Search","Cards","Exam","Homework","Sources"}){ TextView v=tv(t,13,t.equals(tab)?TXT:DIM,t.equals(tab));
-            v.setGravity(Gravity.CENTER); v.setPadding(0,dp(14),0,dp(14));
+        for(String t:new String[]{"Home","Search","Cards","Exam","Homework","Sources"}){ TextView v=tv(t,11,t.equals(tab)?TXT:DIM,t.equals(tab));
+            v.setGravity(Gravity.CENTER); v.setSingleLine(true); v.setPadding(0,dp(14),0,dp(14));
             final String tt=t; v.setOnClickListener(new View.OnClickListener(){public void onClick(View x){tab=tt; render(); refreshTabs(tabs);}});
             tabs.addView(v,new LinearLayout.LayoutParams(0,-2,1)); }
         root.addView(tabs); setContentView(root); render();
